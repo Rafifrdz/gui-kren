@@ -1,6 +1,7 @@
 Node.class
 Main.class
+InputHandler.class
+CargoBox.class
 FirstPersonCamera.class
 Main$1.class
-InputHandler.class
 SingleLinkedList.class
